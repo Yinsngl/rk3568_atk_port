@@ -1,0 +1,13 @@
+diff --git a/ohos/app/app_internal.gni b/ohos/app/app_internal.gni
+index 6e75c883..30fb3d9d 100644
+--- a/ohos/app/app_internal.gni
++++ b/ohos/app/app_internal.gni
+@@ -523,7 +523,7 @@ template("app_sign") {
+       _certificate_file,
+     ]
+ 
+-    outputs = [ "${target_out_dir}/${target_name}.stamp" ]
++    outputs = [ "${target_out_dir}/${target_name}_app_sign.stamp" ]
+ 
+     args = [
+       "--keyPwd",

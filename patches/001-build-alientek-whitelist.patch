@@ -1,0 +1,27 @@
+diff --git a/compile_standard_whitelist.json b/compile_standard_whitelist.json
+index 008ad010..c18c2d30 100644
+--- a/compile_standard_whitelist.json
++++ b/compile_standard_whitelist.json
+@@ -6,7 +6,9 @@
+         "device/qemu/arm_virt/linux/ohos.build",
+         "third_party/flutter/glfw/bundle.json",
+         "vendor/hihope/rk3568/ohos.build",
+-        "vendor/hihope/ipcamera/ohos.build"
++        "vendor/hihope/ipcamera/ohos.build",
++        "device/board/alientek/rk3568_atk/ohos.build",
++        "vendor/alientek/rk3568_atk/ohos.build"
+     ],
+     "subsystem_components": [],
+     "gn_part_or_subsystem_error": [
+diff --git a/core/gn/ohos_exec_script_allowlist.gni b/core/gn/ohos_exec_script_allowlist.gni
+index 37226d21..966d6f23 100644
+--- a/core/gn/ohos_exec_script_allowlist.gni
++++ b/core/gn/ohos_exec_script_allowlist.gni
+@@ -63,6 +63,7 @@ ohos_exec_script_config = {
+     "//device/board/bearpi/bearpi_hm_micro/liteos_a/BUILD.gn",
+     "//device/board/hihope/dayu210/camera/vdi_impl/v4l2/BUILD.gn",
+     "//device/board/hihope/rk3568/camera/vdi_impl/v4l2/BUILD.gn",
++    "//device/board/alientek/rk3568_atk/camera/vdi_impl/v4l2/BUILD.gn",
+     "//device/board/hisilicon/hispark_aries/liteos_a/BUILD.gn",
+     "//device/board/hisilicon/hispark_taurus/camera/BUILD.gn",
+     "//device/board/hisilicon/hispark_taurus/liteos_a/BUILD.gn",

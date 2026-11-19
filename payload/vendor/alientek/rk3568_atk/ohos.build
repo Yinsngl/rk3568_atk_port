@@ -1,0 +1,18 @@
+{
+  "parts": {
+    "product_rk3568_atk": {
+      "module_list": [
+        "//vendor/alientek/rk3568_atk/default_app_config:default_app_config",
+        "//vendor/alientek/rk3568_atk/image_conf:custom_image_conf",
+        "//vendor/alientek/rk3568_atk/preinstall-config:preinstall-config",
+        "//vendor/alientek/rk3568_atk/resourceschedule:resourceschedule",
+        "//vendor/alientek/rk3568_atk/etc:product_etc_conf",
+        "//vendor/alientek/rk3568_atk/hals/audio:hdf_audio_config",
+        "//vendor/alientek/rk3568_atk/hals/codec/:hdf_codec_config",
+        "//vendor/alientek/rk3568_atk/hdf_config/uhdf:hdf_config",
+        "//vendor/alientek/rk3568_atk/window_config:window_config"
+      ]
+    }
+  },
+  "subsystem": "product_rk3568_atk"
+}

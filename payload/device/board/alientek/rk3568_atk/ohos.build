@@ -1,0 +1,24 @@
+{
+    "subsystem": "device_rk3568_atk",
+    "parts": {
+        "device_rk3568_atk": {
+            "module_list": [
+                "//device/board/alientek/${device_name}:rk3568_group",
+                "//vendor/alientek/${product_name}/bluetooth:libbt_vendor",
+                "//vendor/alientek/${product_name}/bluetooth:BCM4362A2.hcd",
+                "//device/board/alientek/${device_name}/camera/vdi_impl/v4l2:camera_board_vdi_impl"
+            ],
+            "test_list": [
+                "//kernel/linux/build/test:linuxkerneltest",
+                "//device/board/alientek/${device_name}/camera/vdi_impl/v4l2:camera_board_test"
+            ],
+            "inner_kits": []
+        },
+        "rockchip_products": {
+            "module_list": [
+                "//device/soc/rockchip/rk3568/hardware:hardware_group"
+            ],
+            "inner_kits": []
+        }
+    }
+}
